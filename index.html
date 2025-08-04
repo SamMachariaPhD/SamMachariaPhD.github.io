@@ -709,6 +709,7 @@
             .nav-links {
                 flex-wrap: wrap;
                 gap: 1rem;
+                justify-content: center;
             }
 
             .about-grid {
@@ -716,27 +717,50 @@
                 gap: 2rem;
             }
 
+            /* Enhanced mobile timeline */
+            .timeline {
+                padding: 0 1rem;
+            }
+
             .timeline::before {
-                left: 2rem;
+                left: 1.5rem;
+                width: 2px;
             }
 
             .timeline-item {
                 flex-direction: row !important;
-                padding-left: 4rem;
+                padding-left: 3rem;
+                margin-bottom: 3rem;
             }
 
             .timeline-content {
                 width: 100%;
+                padding: 1.5rem;
             }
 
             .timeline-year {
-                left: 2rem;
+                left: 1.5rem;
                 transform: translateY(-50%);
+                padding: 0.5rem 0.75rem;
+                font-size: 0.8rem;
+            }
+
+            .timeline-achievements {
+                padding: 0.75rem;
+            }
+
+            .timeline-achievements li {
+                font-size: 0.85rem;
+                line-height: 1.4;
             }
 
             .credentials {
                 flex-direction: column;
                 align-items: center;
+            }
+
+            .core-areas {
+                grid-template-columns: 1fr;
             }
         }
 
@@ -901,13 +925,13 @@
                             <i class="fas fa-microscope"></i>
                         </div>
                         <h3 class="area-title">Research</h3>
-                        <p class="area-description">Cutting-edge research in molecular motors, biosensors, and bio-inspired technologies published in high-impact journals.</p>
+                        <p class="area-description">Research in molecular motors, biosensors, and bio-inspired technologies with publications in peer-reviewed journals.</p>
                         <ul class="area-highlights">
                             <li>Molecular motor systems & microtubule dynamics</li>
                             <li>Artificial Intelligence of Things (AIoT)</li>
                             <li>BioPhysics & bio-inspired technologies</li>
                             <li>Wireless sensor networks & IoT systems</li>
-                            <li>Publications in Scientific Reports, IEEE Transactions</li>
+                            <li>Publications in scientific journals</li>
                         </ul>
                     </div>
                     
@@ -916,7 +940,7 @@
                             <i class="fas fa-graduation-cap"></i>
                         </div>
                         <h3 class="area-title">Education</h3>
-                        <p class="area-description">Dedicated to teaching and mentoring the next generation of engineers and researchers in mechatronics and related fields.</p>
+                        <p class="area-description">Teaching and mentoring students in mechatronics engineering and related fields.</p>
                         <ul class="area-highlights">
                             <li>Lecturer in Mechatronics Engineering at DeKUT</li>
                             <li>Curriculum development & innovation</li>
@@ -931,13 +955,13 @@
                             <i class="fas fa-rocket"></i>
                         </div>
                         <h3 class="area-title">Product Development</h3>
-                        <p class="area-description">Translating research into practical solutions through SiliconWit platform and innovative engineering projects.</p>
+                        <p class="area-description">Translating research into practical solutions through collaborative innovations and engineering implementations.</p>
                         <ul class="area-highlights">
                             <li>SiliconWit.COM platform founder</li>
-                            <li>Research commercialization</li>
+                            <li>Collaborative research innovations</li>
                             <li>3D-printed sensor technologies</li>
                             <li>Engineering consulting & solutions</li>
-                            <li>Technology transfer & innovation</li>
+                            <li>Technology transfer & practical implementations</li>
                         </ul>
                     </div>
                 </div>
@@ -950,82 +974,8 @@
                     <h2 class="section-title">Professional Timeline</h2>
                     <p class="section-subtitle">Key milestones, publications, and achievements</p>
                 </div>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-content">
-                            <div class="timeline-title">Lecturer & SiliconWit Founder</div>
-                            <div class="timeline-institution">Dedan Kimathi University of Technology</div>
-                            <div class="timeline-description">Leading research in AIoT and BioPhysics while teaching mechatronics engineering. Founded SiliconWit LTD for research commercialization and product development.</div>
-                            <div class="timeline-achievements">
-                                <h4>Key Achievements</h4>
-                                <ul>
-                                    <li>2025: Published <a href="https://doi.org/10.1038/s41598-025-03384-y" target="_blank" style="color: var(--primary-solid); text-decoration: none;">"Active spiralling of microtubules driven by kinesin motors"</a> in Scientific Reports</li>
-                                    <li>2022: Founded <a href="https://siliconwit.com/" target="_blank" style="color: var(--primary-solid); text-decoration: none;">SiliconWit.COM platform</a></li>
-                                    <li>2022: PhD Dissertation <a href="https://doi.org/10.5281/ZENODO.5745872" target="_blank" style="color: var(--primary-solid); text-decoration: none;">"Modelling and Simulation of Biosensors Driven by Myosin Motors"</a></li>
-                                    <li>Ongoing: Leading student research projects in AIoT</li>
-                                    <li>Ongoing: Curriculum development in mechatronics</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="timeline-year">2022 - Present</div>
-                    </div>
-                    
-                    <div class="timeline-item">
-                        <div class="timeline-content">
-                            <div class="timeline-title">PhD Research & Publications</div>
-                            <div class="timeline-institution">Gifu University, Japan</div>
-                            <div class="timeline-description">Intensive research on molecular motor systems and bio-inspired technologies with multiple publications in high-impact journals.</div>
-                            <div class="timeline-achievements">
-                                <h4>Major Publications</h4>
-                                <ul>
-                                    <li>2022: <a href="https://doi.org/10.1109/tnb.2022.3170562" target="_blank" style="color: var(--primary-solid); text-decoration: none;">"Motility resilience of molecular shuttles against defective motors"</a> - IEEE Transactions on NanoBioscience</li>
-                                    <li>2022: <a href="https://doi.org/10.1038/s41598-022-06941-x" target="_blank" style="color: var(--primary-solid); text-decoration: none;">"Linking path and filament persistence lengths of microtubules gliding over kinesin"</a> - Scientific Reports</li>
-                                    <li>2022: <a href="https://doi.org/10.1016/j.bios.2022.114011" target="_blank" style="color: var(--primary-solid); text-decoration: none;">"Effects of defective motors on the active transport in biosensors powered by biomolecular motors"</a> - Biosensors and Bioelectronics</li>
-                                    <li>2021: <a href="https://doi.org/10.1007/978-3-030-92163-7_17" target="_blank" style="color: var(--primary-solid); text-decoration: none;">"A Mathematical Model Predicting Gliding Speed of Actin Molecular Shuttles"</a> - LNICST</li>
-                                    <li>2021: <a href="https://doi.org/10.1109/mhs53471.2021.9767188" target="_blank" style="color: var(--primary-solid); text-decoration: none;">"Simulations of Actomyosin-Based Molecular Shuttles Controlled by External Force"</a> - IEEE MHS Conference</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="timeline-year">2018 - 2022</div>
-                    </div>
-                    
-                    <div class="timeline-item">
-                        <div class="timeline-content">
-                            <div class="timeline-title">Graduate Research & Teaching</div>
-                            <div class="timeline-institution">Dedan Kimathi University of Technology</div>
-                            <div class="timeline-description">Advanced studies in manufacturing and automation while serving as graduate assistant and conducting research on wireless sensor networks.</div>
-                            <div class="timeline-achievements">
-                                <h4>Research Output</h4>
-                                <ul>
-                                    <li>2019: MSc Thesis <a href="https://doi.org/10.5281/ZENODO.5573869" target="_blank" style="color: var(--primary-solid); text-decoration: none;">"Design and Implementation of an Advanced System for Wind Resource Assessment"</a></li>
-                                    <li>2018: Published <a href="https://doi.org/10.3390/designs2030021" target="_blank" style="color: var(--primary-solid); text-decoration: none;">"Design and calibration of a 3D-printed cup-vane wireless sensor node"</a> in Designs journal</li>
-                                    <li>2018: Graduate Assistant in Mechatronics Engineering</li>
-                                    <li>2017-2018: Graduate Assistant at Meru University of Science and Technology</li>
-                                    <li>2016: Published <a href="https://doi.org/10.5281/zenodo.5573980" target="_blank" style="color: var(--primary-solid); text-decoration: none;">"Development of Interface for control of the postgraduate students workload in terms of ECTS credits"</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="timeline-year">2016 - 2018</div>
-                    </div>
-                    
-                    <div class="timeline-item">
-                        <div class="timeline-content">
-                            <div class="timeline-title">Mechatronics Engineering Foundation</div>
-                            <div class="timeline-institution">Dedan Kimathi University of Technology</div>
-                            <div class="timeline-description">Comprehensive foundation in mechatronics systems, robotics, and control systems with practical industry experience.</div>
-                            <div class="timeline-achievements">
-                                <h4>Key Experiences</h4>
-                                <ul>
-                                    <li>2014: BSc Project <a href="https://doi.org/10.5281/ZENODO.5573975" target="_blank" style="color: var(--primary-solid); text-decoration: none;">"Development of a low-cost subtractive-additive machine"</a></li>
-                                    <li>2013: Mechatronic Intern at Mantrac Kenya Ltd</li>
-                                    <li>Hands-on training in industrial automation</li>
-                                    <li>Foundation in robotics and control systems</li>
-                                    <li>Early interest in engineering innovation</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="timeline-year">2010 - 2015</div>
-                    </div>
+                <div class="timeline" id="timeline-container">
+                    <!-- Timeline will be generated by JavaScript -->
                 </div>
             </div>
         </section>
@@ -1142,6 +1092,252 @@
     </footer>
 
     <script>
+        // ========================================
+        // TIMELINE DATA - Easy to Add New Milestones
+        // ========================================
+        // To add a new milestone, simply add a new object to this array
+        const timelineData = [
+            {
+                year: "2022 - Present",
+                title: "Lecturer & SiliconWit Founder",
+                institution: "Dedan Kimathi University of Technology",
+                description: "Conducting research in AIoT and BioPhysics while teaching mechatronics engineering. Founded SiliconWit for collaborative innovations in research, education, and practical implementations.",
+                achievementTitle: "Key Achievements",
+                achievements: [
+                    {
+                        year: "2025",
+                        text: "Published",
+                        link: "https://doi.org/10.1038/s41598-025-03384-y",
+                        title: "Active spiralling of microtubules driven by kinesin motors",
+                        journal: "in Scientific Reports"
+                    },
+                    {
+                        year: "2022",
+                        text: "Founded",
+                        link: "https://siliconwit.com/",
+                        title: "SiliconWit.COM platform",
+                        journal: ""
+                    },
+                    {
+                        year: "2022",
+                        text: "PhD Dissertation",
+                        link: "https://doi.org/10.5281/ZENODO.5745872",
+                        title: "Modelling and Simulation of Biosensors Driven by Myosin Motors",
+                        journal: ""
+                    },
+                    {
+                        year: "Ongoing",
+                        text: "Supervising student research projects in AIoT",
+                        link: "",
+                        title: "",
+                        journal: ""
+                    },
+                    {
+                        year: "Ongoing",
+                        text: "Curriculum development in mechatronics",
+                        link: "",
+                        title: "",
+                        journal: ""
+                    }
+                ]
+            },
+            {
+                year: "2018 - 2022",
+                title: "PhD Research & Publications",
+                institution: "Gifu University, Japan",
+                description: "Research on molecular motor systems and bio-inspired technologies with publications in peer-reviewed journals.",
+                achievementTitle: "Major Publications",
+                achievements: [
+                    {
+                        year: "2022",
+                        text: "",
+                        link: "https://doi.org/10.1109/tnb.2022.3170562",
+                        title: "Motility resilience of molecular shuttles against defective motors",
+                        journal: "- IEEE Transactions on NanoBioscience"
+                    },
+                    {
+                        year: "2022",
+                        text: "",
+                        link: "https://doi.org/10.1038/s41598-022-06941-x",
+                        title: "Linking path and filament persistence lengths of microtubules gliding over kinesin",
+                        journal: "- Scientific Reports"
+                    },
+                    {
+                        year: "2022",
+                        text: "",
+                        link: "https://doi.org/10.1016/j.bios.2022.114011",
+                        title: "Effects of defective motors on the active transport in biosensors powered by biomolecular motors",
+                        journal: "- Biosensors and Bioelectronics"
+                    },
+                    {
+                        year: "2021",
+                        text: "",
+                        link: "https://doi.org/10.1007/978-3-030-92163-7_17",
+                        title: "A Mathematical Model Predicting Gliding Speed of Actin Molecular Shuttles",
+                        journal: "- LNICST"
+                    },
+                    {
+                        year: "2021",
+                        text: "",
+                        link: "https://doi.org/10.1109/mhs53471.2021.9767188",
+                        title: "Simulations of Actomyosin-Based Molecular Shuttles Controlled by External Force",
+                        journal: "- IEEE MHS Conference"
+                    }
+                ]
+            },
+            {
+                year: "2016 - 2018",
+                title: "Graduate Research & Teaching",
+                institution: "Dedan Kimathi University of Technology",
+                description: "Advanced studies in manufacturing and automation while serving as graduate assistant and conducting research on wireless sensor networks.",
+                achievementTitle: "Research Output",
+                achievements: [
+                    {
+                        year: "2019",
+                        text: "MSc Thesis",
+                        link: "https://doi.org/10.5281/ZENODO.5573869",
+                        title: "Design and Implementation of an Advanced System for Wind Resource Assessment",
+                        journal: ""
+                    },
+                    {
+                        year: "2018",
+                        text: "Published",
+                        link: "https://doi.org/10.3390/designs2030021",
+                        title: "Design and calibration of a 3D-printed cup-vane wireless sensor node",
+                        journal: "in Designs journal"
+                    },
+                    {
+                        year: "2018",
+                        text: "Graduate Assistant in Mechatronics Engineering",
+                        link: "",
+                        title: "",
+                        journal: ""
+                    },
+                    {
+                        year: "2017-2018",
+                        text: "Graduate Assistant at Meru University of Science and Technology",
+                        link: "",
+                        title: "",
+                        journal: ""
+                    },
+                    {
+                        year: "2016",
+                        text: "Published",
+                        link: "https://doi.org/10.5281/zenodo.5573980",
+                        title: "Development of Interface for control of the postgraduate students workload in terms of ECTS credits",
+                        journal: ""
+                    }
+                ]
+            },
+            {
+                year: "2010 - 2015",
+                title: "Mechatronics Engineering Foundation",
+                institution: "Dedan Kimathi University of Technology",
+                description: "Comprehensive foundation in mechatronics systems, robotics, and control systems with practical industry experience.",
+                achievementTitle: "Key Experiences",
+                achievements: [
+                    {
+                        year: "2014",
+                        text: "BSc Project",
+                        link: "https://doi.org/10.5281/ZENODO.5573975",
+                        title: "Development of a low-cost subtractive-additive machine",
+                        journal: ""
+                    },
+                    {
+                        year: "2013",
+                        text: "Mechatronic Intern at Mantrac Kenya Ltd",
+                        link: "",
+                        title: "",
+                        journal: ""
+                    },
+                    {
+                        year: "",
+                        text: "Hands-on training in industrial automation",
+                        link: "",
+                        title: "",
+                        journal: ""
+                    },
+                    {
+                        year: "",
+                        text: "Foundation in robotics and control systems",
+                        link: "",
+                        title: "",
+                        journal: ""
+                    },
+                    {
+                        year: "",
+                        text: "Early interest in engineering innovation",
+                        link: "",
+                        title: "",
+                        journal: ""
+                    }
+                ]
+            }
+        ];
+
+        // Function to generate timeline HTML
+        function generateTimeline() {
+            const timelineContainer = document.getElementById('timeline-container');
+            if (!timelineContainer) return;
+
+            let timelineHTML = '';
+            
+            timelineData.forEach((milestone, index) => {
+                // Create achievement items
+                let achievementsList = '';
+                milestone.achievements.forEach(achievement => {
+                    let achievementHTML = `<li>`;
+                    
+                    if (achievement.year) {
+                        achievementHTML += `${achievement.year}: `;
+                    }
+                    
+                    if (achievement.link) {
+                        achievementHTML += `<a href="${achievement.link}" target="_blank" style="color: var(--primary-solid); text-decoration: none;">`;
+                        if (achievement.text) {
+                            achievementHTML += `${achievement.text} `;
+                        }
+                        achievementHTML += `"${achievement.title}"</a>`;
+                    } else {
+                        achievementHTML += achievement.text;
+                        if (achievement.title) {
+                            achievementHTML += ` "${achievement.title}"`;
+                        }
+                    }
+                    
+                    if (achievement.journal) {
+                        achievementHTML += ` ${achievement.journal}`;
+                    }
+                    
+                    achievementHTML += `</li>`;
+                    achievementsList += achievementHTML;
+                });
+
+                // Create timeline item
+                timelineHTML += `
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <div class="timeline-title">${milestone.title}</div>
+                            <div class="timeline-institution">${milestone.institution}</div>
+                            <div class="timeline-description">${milestone.description}</div>
+                            <div class="timeline-achievements">
+                                <h4>${milestone.achievementTitle}</h4>
+                                <ul>
+                                    ${achievementsList}
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-year">${milestone.year}</div>
+                    </div>
+                `;
+            });
+
+            timelineContainer.innerHTML = timelineHTML;
+        }
+
+        // Generate timeline on page load
+        document.addEventListener('DOMContentLoaded', generateTimeline);
+
         // Smooth scrolling for navigation links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
