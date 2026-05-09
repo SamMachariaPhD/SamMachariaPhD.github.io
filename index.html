@@ -201,11 +201,24 @@
             font-size: 0.9rem;
             border: 1px solid rgba(255, 255, 255, 0.3);
             transition: var(--transition);
+            color: white;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            cursor: pointer;
         }
 
         .credential-badge:hover {
-            background: rgba(255, 255, 255, 0.3);
+            background: rgba(255, 255, 255, 0.35);
+            border-color: rgba(255, 255, 255, 0.55);
             transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+        }
+
+        .credential-badge i {
+            font-size: 0.85rem;
+            opacity: 0.9;
         }
 
         /* Navigation */
@@ -847,11 +860,26 @@
                     </div>
                     
                     <div class="credentials">
-                        <div class="credential-badge">PhD, Gifu University</div>
-                        <div class="credential-badge">Lecturer, DeKUT</div>
-                        <div class="credential-badge">EBK Registered</div>
-                        <div class="credential-badge">IEK Member</div>
-                        <div class="credential-badge">SiliconWit Founder</div>
+                        <a href="https://doi.org/10.5281/ZENODO.5745872" target="_blank" rel="noopener" class="credential-badge" title="PhD dissertation, Gifu University">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>PhD, Gifu University</span>
+                        </a>
+                        <a href="https://mechatronics.dkut.ac.ke/dr-samuel-macharia-kangiri/" target="_blank" rel="noopener" class="credential-badge" title="Faculty profile at DeKUT">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                            <span>Lecturer, DeKUT</span>
+                        </a>
+                        <a href="https://engineers.ebk.go.ke/search/search-card/UFJPRjAwNTA4Mw==" target="_blank" rel="noopener" class="credential-badge" title="Engineers Board of Kenya registration">
+                            <i class="fas fa-certificate"></i>
+                            <span>EBK Registered</span>
+                        </a>
+                        <a href="https://members.iekenya.org/search/search-card/UFJPRjAwMTI4MzA=" target="_blank" rel="noopener" class="credential-badge" title="Institution of Engineers of Kenya membership">
+                            <i class="fas fa-users"></i>
+                            <span>IEK Member</span>
+                        </a>
+                        <a href="https://siliconwit.com/" target="_blank" rel="noopener" class="credential-badge" title="SiliconWit, parallel project">
+                            <i class="fas fa-globe"></i>
+                            <span>SiliconWit</span>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -885,7 +913,7 @@
                         
                         <p>👨‍💻 Summary of my work is available at <a href="https://orcid.org/0000-0002-7326-7502" target="_blank" style="color: var(--primary-solid); text-decoration: none;">orcid.org/0000-0002-7326-7502</a>.</p>
                         
-                        <p>📝 Visit our new platform <a href="https://siliconwit.com/" target="_blank" style="color: var(--primary-solid); text-decoration: none;">SiliconWit.COM</a> for research, education, and product development.</p>
+                        <p>📝 SiliconWit is a parallel project I lead, with two surfaces: <a href="https://siliconwit.com/" target="_blank" style="color: var(--primary-solid); text-decoration: none;">siliconwit.com</a> for research, education, and engineering content, and <a href="https://siliconwit.io/" target="_blank" style="color: var(--primary-solid); text-decoration: none;">siliconwit.io</a> for IoT/AIoT operations (real-time dashboards, alerts, and AI anomaly detection).</p>
                         
                         <div class="fun-fact">
                             <p>⚡ <strong>Fun fact:</strong> Science is, so far, the most reliable tool for uncovering objective truths about nature.</p>
@@ -957,11 +985,11 @@
                         <h3 class="area-title">Product Development</h3>
                         <p class="area-description">Translating research into practical solutions through collaborative innovations and engineering implementations.</p>
                         <ul class="area-highlights">
-                            <li>SiliconWit.COM platform founder</li>
+                            <li><a href="https://siliconwit.com/" target="_blank" style="color: var(--primary-solid); text-decoration: none;">siliconwit.com</a> (learning hub)</li>
+                            <li><a href="https://siliconwit.io/" target="_blank" style="color: var(--primary-solid); text-decoration: none;">siliconwit.io</a> (IoT/AIoT operations)</li>
                             <li>Collaborative research innovations</li>
                             <li>3D-printed sensor technologies</li>
-                            <li>Engineering consulting & solutions</li>
-                            <li>Technology transfer & practical implementations</li>
+                            <li>Engineering consulting and solutions</li>
                         </ul>
                     </div>
                 </div>
@@ -1059,7 +1087,11 @@
                         </h3>
                         <a href="https://siliconwit.com/" target="_blank" class="link-item">
                             <div class="link-icon"><i class="fas fa-globe"></i></div>
-                            <span>SiliconWit Platform</span>
+                            <span>SiliconWit.com (learning hub)</span>
+                        </a>
+                        <a href="https://siliconwit.io/" target="_blank" class="link-item">
+                            <div class="link-icon"><i class="fas fa-broadcast-tower"></i></div>
+                            <span>SiliconWit.io (IoT platform)</span>
                         </a>
                         <a href="https://www.goodreads.com/SamMachariaPhD" target="_blank" class="link-item">
                             <div class="link-icon"><i class="fas fa-book"></i></div>
@@ -1082,7 +1114,8 @@
                 <p style="margin-bottom: 2rem; opacity: 0.8;">Interested in research, education, or product development opportunities?</p>
                 <div class="footer-links">
                     <a href="https://orcid.org/0000-0002-7326-7502" target="_blank">ORCID</a>
-                    <a href="https://siliconwit.com/" target="_blank">SiliconWit</a>
+                    <a href="https://siliconwit.com/" target="_blank">SiliconWit.com</a>
+                    <a href="https://siliconwit.io/" target="_blank">SiliconWit.io</a>
                     <a href="https://scholar.google.co.jp/citations?user=jLrt9VsAAAAJ&hl" target="_blank">Google Scholar</a>
                     <a href="https://github.com/sammachariaphd" target="_blank">GitHub</a>
                 </div>
